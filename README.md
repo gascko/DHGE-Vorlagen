@@ -41,9 +41,9 @@
 * [Statista](https://de.statista.com/homepage)
 * [Electropedia](https://www.electropedia.org/)
 * [ISO Online Browsing Platform](https://www.iso.org/obp/ui)
-* [Sci-Hub Zugriff auf wissenschaftliche Paper (Rechtliche Umstritten!)](https://sci-hub.st/)
+* [Sci-Hub Zugriff auf wissenschaftliche Paper (Rechtlich Umstritten!)](https://sci-hub.st/)
 * [ResearchGate](https://www.researchgate.net/)
-* [Library Genesis (Rechtliche Umstritten!)](https://libgen.com.de/search.php)
+* [Library Genesis (Rechtlich Umstritten!)](https://libgen.com.de/search.php)
 * [Electronic Journals Library (Universität Regensburg)](https://ezb.ur.de/index.phtml?bibid=UBR&colors=7&lang=en)
 * [Datenbank Infosystem DBIS (Universität Regensburg)](https://dbis.uni-regensburg.de/UBR/)
 
