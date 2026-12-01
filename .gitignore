@@ -7,6 +7,9 @@
 *.gls
 *.glg
 *.ist
+*.acn
+*.acr
+*.alg
 *.fdb_latexmk
 *.glo
 *.idx
